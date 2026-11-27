@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\PP\\ClanBattle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\clanmodel\\clan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\clanmodel\\clan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\mementos\\clanmementos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\mementos\\clanmementos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\movement\\movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\movement\\movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\mediators\\clanbattlemediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\mediators\\clanbattlemediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\imemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\imemento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iclanmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iclanmediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\clanmodel\\squad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\clanmodel\\squad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\clanmodel\\clanleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\clanmodel\\clanleader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\services\\pseudographicclanrender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\services\\pseudographicclanrender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\commands\\clancommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\commands\\clancommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\services\\clangenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\services\\clangenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\decorators\\unitdecorators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\decorators\\unitdecorators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\units\\units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\units\\units.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\units\\unitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\units\\unitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iunitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iunitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\units\\concreteunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\units\\concreteunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iprototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iprototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\factories\\unitfactories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\factories\\unitfactories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\equipment\\weapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\equipment\\weapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iunitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iunitfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iweapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iweapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\services\\textclanrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\services\\textclanrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\iclanrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\iclanrenderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\icoordinates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\icoordinates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\interfaces\\imovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\interfaces\\imovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\models\\visualizers\\clanvisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:models\\visualizers\\clanvisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|d:\\university\\pp\\clanbattle\\clanbattle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F4905A25-1D55-D271-824A-56C6AA748F0C}|ClanBattle.csproj|solutionrelative:clanbattle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClanMementos.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Mementos\\ClanMementos.cs",
+              "RelativeDocumentMoniker": "Models\\Mementos\\ClanMementos.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Mementos\\ClanMementos.cs",
+              "RelativeToolTip": "Models\\Mementos\\ClanMementos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T14:00:42.55Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAAUBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T20:36:19.523Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movement.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Movement\\Movement.cs",
+              "RelativeDocumentMoniker": "Models\\Movement\\Movement.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Movement\\Movement.cs",
+              "RelativeToolTip": "Models\\Movement\\Movement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:36:09.849Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Clan.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\Clan.cs",
+              "RelativeDocumentMoniker": "Models\\ClanModel\\Clan.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\Clan.cs",
+              "RelativeToolTip": "Models\\ClanModel\\Clan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:44:10.37Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClanBattleMediator.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Mediators\\ClanBattleMediator.cs",
+              "RelativeDocumentMoniker": "Models\\Mediators\\ClanBattleMediator.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Mediators\\ClanBattleMediator.cs",
+              "RelativeToolTip": "Models\\Mediators\\ClanBattleMediator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:40:08.256Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IMemento.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IMemento.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IMemento.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IMemento.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IMemento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:59:47.357Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IClanMediator.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IClanMediator.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IClanMediator.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IClanMediator.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IClanMediator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:37:58.194Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClanCommands.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Commands\\ClanCommands.cs",
+              "RelativeDocumentMoniker": "Models\\Commands\\ClanCommands.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Commands\\ClanCommands.cs",
+              "RelativeToolTip": "Models\\Commands\\ClanCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:40:41.528Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClanLeader.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\ClanLeader.cs",
+              "RelativeDocumentMoniker": "Models\\ClanModel\\ClanLeader.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\ClanLeader.cs",
+              "RelativeToolTip": "Models\\ClanModel\\ClanLeader.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:43:38.863Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Squad.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\Squad.cs",
+              "RelativeDocumentMoniker": "Models\\ClanModel\\Squad.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\ClanModel\\Squad.cs",
+              "RelativeToolTip": "Models\\ClanModel\\Squad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:43:03.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PseudoGraphicClanRender.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Services\\PseudoGraphicClanRender.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\PseudoGraphicClanRender.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Services\\PseudoGraphicClanRender.cs",
+              "RelativeToolTip": "Models\\Services\\PseudoGraphicClanRender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:48:36.23Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClanGenerator.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Services\\ClanGenerator.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\ClanGenerator.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Services\\ClanGenerator.cs",
+              "RelativeToolTip": "Models\\Services\\ClanGenerator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:45:23.047Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UnitDecorators.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Decorators\\UnitDecorators.cs",
+              "RelativeDocumentMoniker": "Models\\Decorators\\UnitDecorators.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Decorators\\UnitDecorators.cs",
+              "RelativeToolTip": "Models\\Decorators\\UnitDecorators.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:46:24.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Units.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Units\\Units.cs",
+              "RelativeDocumentMoniker": "Models\\Units\\Units.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Units\\Units.cs",
+              "RelativeToolTip": "Models\\Units\\Units.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:38:32.896Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnitState.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Units\\UnitState.cs",
+              "RelativeDocumentMoniker": "Models\\Units\\UnitState.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Units\\UnitState.cs",
+              "RelativeToolTip": "Models\\Units\\UnitState.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:24:21.786Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUnit.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnit.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IUnit.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnit.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IUnit.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:37:17.129Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUnitState.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnitState.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IUnitState.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnitState.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IUnitState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:24:14.055Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConcreteUnits.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Units\\ConcreteUnits.cs",
+              "RelativeDocumentMoniker": "Models\\Units\\ConcreteUnits.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Units\\ConcreteUnits.cs",
+              "RelativeToolTip": "Models\\Units\\ConcreteUnits.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwC8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:31:05.979Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPrototype.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IPrototype.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IPrototype.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IPrototype.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IPrototype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:37:00.668Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\ICommandHandler.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\ICommandHandler.cs",
+              "RelativeToolTip": "Models\\Interfaces\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T16:38:53.898Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IWeapons.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IWeapons.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IWeapons.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IWeapons.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IWeapons.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:14:19.35Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Weapons.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Equipment\\Weapons.cs",
+              "RelativeDocumentMoniker": "Models\\Equipment\\Weapons.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Equipment\\Weapons.cs",
+              "RelativeToolTip": "Models\\Equipment\\Weapons.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:14:59.025Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnitFactories.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Factories\\UnitFactories.cs",
+              "RelativeDocumentMoniker": "Models\\Factories\\UnitFactories.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Factories\\UnitFactories.cs",
+              "RelativeToolTip": "Models\\Factories\\UnitFactories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:41:28.191Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUnitFactory.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnitFactory.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IUnitFactory.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IUnitFactory.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IUnitFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:40:52.39Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TextClanRenderer.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Services\\TextClanRenderer.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\TextClanRenderer.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Services\\TextClanRenderer.cs",
+              "RelativeToolTip": "Models\\Services\\TextClanRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:47:18.049Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IClanRenderer.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IClanRenderer.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IClanRenderer.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IClanRenderer.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IClanRenderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:47:00.508Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICoordinates.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\ICoordinates.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\ICoordinates.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\ICoordinates.cs",
+              "RelativeToolTip": "Models\\Interfaces\\ICoordinates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:05:39.107Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IMovement.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IMovement.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces\\IMovement.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Interfaces\\IMovement.cs",
+              "RelativeToolTip": "Models\\Interfaces\\IMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T20:34:29.608Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ClanVisualizer.cs",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\Models\\Visualizers\\ClanVisualizer.cs",
+              "RelativeDocumentMoniker": "Models\\Visualizers\\ClanVisualizer.cs",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\Models\\Visualizers\\ClanVisualizer.cs",
+              "RelativeToolTip": "Models\\Visualizers\\ClanVisualizer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:54:21.663Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ClanBattle",
+              "DocumentMoniker": "D:\\university\\PP\\ClanBattle\\ClanBattle.csproj",
+              "RelativeDocumentMoniker": "ClanBattle.csproj",
+              "ToolTip": "D:\\university\\PP\\ClanBattle\\ClanBattle.csproj",
+              "RelativeToolTip": "ClanBattle.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-25T20:00:54.058Z",
+              "OwnerCaption": "ClanBattle"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

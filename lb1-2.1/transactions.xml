@@ -1,0 +1,14 @@
+<Transactions>
+  <Transaction>
+    <Id>TX-201</Id>
+    <Amount>450.00</Amount>
+    <Date>2026-05-06</Date>
+    <Currency>GBP</Currency>
+  </Transaction>
+  <Transaction>
+    <Id></Id>
+    <Amount>100.00</Amount>
+    <Date>2026-05-07</Date>
+    <Currency>USD</Currency>
+  </Transaction>
+</Transactions>

@@ -1,0 +1,16 @@
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.exe
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.deps.json
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.runtimeconfig.json
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.runtimeconfig.dev.json
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.dll
+D:\university\PP\ClanBattle\bin\Debug\net10.0\ClanBattle.pdb
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.GeneratedMSBuildEditorConfig.editorconfig
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.AssemblyInfoInputs.cache
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.AssemblyInfo.cs
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.csproj.CoreCompileInputs.cache
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.dll
+D:\university\PP\ClanBattle\obj\Debug\net10.0\refint\ClanBattle.dll
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.pdb
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.genruntimeconfig.cache
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ref\ClanBattle.dll
+D:\university\PP\ClanBattle\obj\Debug\net10.0\ClanBattle.csproj.Up2Date

@@ -1,0 +1,16 @@
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.exe
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.deps.json
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.runtimeconfig.json
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.runtimeconfig.dev.json
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.dll
+D:\university\PP\lb1\bin\Debug\net10.0\lb1.pdb
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.GeneratedMSBuildEditorConfig.editorconfig
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.AssemblyInfoInputs.cache
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.AssemblyInfo.cs
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.csproj.CoreCompileInputs.cache
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.dll
+D:\university\PP\lb1\obj\Debug\net10.0\refint\lb1.dll
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.pdb
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.genruntimeconfig.cache
+D:\university\PP\lb1\obj\Debug\net10.0\ref\lb1.dll
+D:\university\PP\lb1\obj\Debug\net10.0\lb1.csproj.Up2Date

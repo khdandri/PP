@@ -1,0 +1,16 @@
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.exe
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.deps.json
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.runtimeconfig.json
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.runtimeconfig.dev.json
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.dll
+D:\university\PP\LightCalcutor\bin\Debug\net10.0\LightCalcutor.pdb
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.GeneratedMSBuildEditorConfig.editorconfig
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.AssemblyInfoInputs.cache
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.AssemblyInfo.cs
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.csproj.CoreCompileInputs.cache
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.dll
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\refint\LightCalcutor.dll
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.pdb
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCalcutor.genruntimeconfig.cache
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\ref\LightCalcutor.dll
+D:\university\PP\LightCalcutor\obj\Debug\net10.0\LightCal.E501E006.Up2Date

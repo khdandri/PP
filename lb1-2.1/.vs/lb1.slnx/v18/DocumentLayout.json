@@ -1,0 +1,413 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\PP\\lb1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\models\\importresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:models\\importresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\patterns\\parserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:patterns\\parserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\patterns\\importprocessorbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:patterns\\importprocessorbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\patterns\\importconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:patterns\\importconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\importprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:importprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\services\\inmemorytransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:services\\inmemorytransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\services\\fileimportsummarywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:services\\fileimportsummarywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\services\\consoleprogressreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:services\\consoleprogressreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\readers\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:readers\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\parsers\\csvtransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:parsers\\csvtransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\parsers\\xmltransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:parsers\\xmltransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\services\\transactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:services\\transactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\parsers\\jsontransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:parsers\\jsontransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\readers\\networkstreamreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:readers\\networkstreamreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\itransactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\itransactionvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\itransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\itransactionparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\iprogressreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\iprogressreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\iimportsummarywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\iimportsummarywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\interfaces\\idatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:interfaces\\idatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|d:\\university\\pp\\lb1\\lb1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C66DCE14-A676-1AF5-BF2B-B8E8B995B3FF}|lb1.csproj|solutionrelative:lb1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ParserFactory.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Patterns\\ParserFactory.cs",
+              "RelativeDocumentMoniker": "Patterns\\ParserFactory.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Patterns\\ParserFactory.cs",
+              "RelativeToolTip": "Patterns\\ParserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T20:09:36.252Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwGIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T16:50:32.69Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImportResult.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Models\\ImportResult.cs",
+              "RelativeDocumentMoniker": "Models\\ImportResult.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Models\\ImportResult.cs",
+              "RelativeToolTip": "Models\\ImportResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:11:03.443Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ImportProcessorBuilder.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Patterns\\ImportProcessorBuilder.cs",
+              "RelativeDocumentMoniker": "Patterns\\ImportProcessorBuilder.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Patterns\\ImportProcessorBuilder.cs",
+              "RelativeToolTip": "Patterns\\ImportProcessorBuilder.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T20:09:49.213Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImportConfiguration.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Patterns\\ImportConfiguration.cs",
+              "RelativeDocumentMoniker": "Patterns\\ImportConfiguration.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Patterns\\ImportConfiguration.cs",
+              "RelativeToolTip": "Patterns\\ImportConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T20:10:10.565Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "XmlTransactionParser.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Parsers\\XmlTransactionParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\XmlTransactionParser.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Parsers\\XmlTransactionParser.cs",
+              "RelativeToolTip": "Parsers\\XmlTransactionParser.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:14:09.278Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileReader.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Readers\\FileReader.cs",
+              "RelativeDocumentMoniker": "Readers\\FileReader.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Readers\\FileReader.cs",
+              "RelativeToolTip": "Readers\\FileReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:13:07.19Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CsvTransactionParser.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Parsers\\CsvTransactionParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\CsvTransactionParser.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Parsers\\CsvTransactionParser.cs",
+              "RelativeToolTip": "Parsers\\CsvTransactionParser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:13:41.348Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImportProcessor.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\ImportProcessor.cs",
+              "RelativeDocumentMoniker": "ImportProcessor.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\ImportProcessor.cs",
+              "RelativeToolTip": "ImportProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:10:06.955Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryTransactionRepository.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Services\\InMemoryTransactionRepository.cs",
+              "RelativeDocumentMoniker": "Services\\InMemoryTransactionRepository.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Services\\InMemoryTransactionRepository.cs",
+              "RelativeToolTip": "Services\\InMemoryTransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:14:46.57Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileImportSummaryWriter.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Services\\FileImportSummaryWriter.cs",
+              "RelativeDocumentMoniker": "Services\\FileImportSummaryWriter.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Services\\FileImportSummaryWriter.cs",
+              "RelativeToolTip": "Services\\FileImportSummaryWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:15:06.059Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConsoleProgressReporter.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Services\\ConsoleProgressReporter.cs",
+              "RelativeDocumentMoniker": "Services\\ConsoleProgressReporter.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Services\\ConsoleProgressReporter.cs",
+              "RelativeToolTip": "Services\\ConsoleProgressReporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:14:57.235Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TransactionValidator.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Services\\TransactionValidator.cs",
+              "RelativeDocumentMoniker": "Services\\TransactionValidator.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Services\\TransactionValidator.cs",
+              "RelativeToolTip": "Services\\TransactionValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:14:37.726Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JsonTransactionParser.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Parsers\\JsonTransactionParser.cs",
+              "RelativeDocumentMoniker": "Parsers\\JsonTransactionParser.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Parsers\\JsonTransactionParser.cs",
+              "RelativeToolTip": "Parsers\\JsonTransactionParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:13:50.8Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NetworkStreamReader.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Readers\\NetworkStreamReader.cs",
+              "RelativeDocumentMoniker": "Readers\\NetworkStreamReader.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Readers\\NetworkStreamReader.cs",
+              "RelativeToolTip": "Readers\\NetworkStreamReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:13:21.287Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Models\\Transaction.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Models\\Transaction.cs",
+              "RelativeToolTip": "Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:10:55.825Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITransactionValidator.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionValidator.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITransactionValidator.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionValidator.cs",
+              "RelativeToolTip": "Interfaces\\ITransactionValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:11:46.04Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITransactionRepository.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionRepository.cs",
+              "RelativeToolTip": "Interfaces\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:12:03.884Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITransactionParser.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionParser.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITransactionParser.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\ITransactionParser.cs",
+              "RelativeToolTip": "Interfaces\\ITransactionParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:11:30.658Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProgressReporter.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\IProgressReporter.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IProgressReporter.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\IProgressReporter.cs",
+              "RelativeToolTip": "Interfaces\\IProgressReporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:12:12.912Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IImportSummaryWriter.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\IImportSummaryWriter.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IImportSummaryWriter.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\IImportSummaryWriter.cs",
+              "RelativeToolTip": "Interfaces\\IImportSummaryWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:12:27.188Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IDataReader.cs",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\Interfaces\\IDataReader.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDataReader.cs",
+              "ToolTip": "D:\\university\\PP\\lb1\\Interfaces\\IDataReader.cs",
+              "RelativeToolTip": "Interfaces\\IDataReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:11:15.958Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "lb1",
+              "DocumentMoniker": "D:\\university\\PP\\lb1\\lb1.csproj",
+              "RelativeDocumentMoniker": "lb1.csproj",
+              "ToolTip": "D:\\university\\PP\\lb1\\lb1.csproj",
+              "RelativeToolTip": "lb1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-23T17:26:08.936Z",
+              "OwnerCaption": "lb1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
